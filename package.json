@@ -1,0 +1,16 @@
+{
+  "name": "smart-expense-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace=apps/api run dev",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "build": "npm --workspace=apps/api run build && npm --workspace=apps/web run build",
+    "test": "npm --workspace=apps/api test && npm --workspace=apps/web test",
+    "prisma:generate": "npm --workspace=apps/api run prisma:generate"
+  }
+}
